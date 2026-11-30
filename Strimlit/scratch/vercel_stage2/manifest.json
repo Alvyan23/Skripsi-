@@ -1,0 +1,142 @@
+[
+  {
+    "file": "Dockerfile.vercel",
+    "sha": "9fd6781134610776d768049e357e96ec42bd0950",
+    "size": 760,
+    "b64_len": 1016,
+    "b64_file": "scratch/vercel_stage2\\b64\\Dockerfile.vercel.b64"
+  },
+  {
+    "file": "requirements.txt",
+    "sha": "45e18c661f1dc73e9036e377b4b1cb952b264c3c",
+    "size": 201,
+    "b64_len": 268,
+    "b64_file": "scratch/vercel_stage2\\b64\\requirements.txt.b64"
+  },
+  {
+    "file": "unpack.py",
+    "sha": "6380846eee014638899fbc1502fedfce83abb8ab",
+    "size": 2175,
+    "b64_len": 2900,
+    "b64_file": "scratch/vercel_stage2\\b64\\unpack.py.b64"
+  },
+  {
+    "file": "bundle/am_00.bin",
+    "sha": "3759a1471729220f545ea3c36f30658935f93b9e",
+    "size": 10000,
+    "b64_len": 13336,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__am_00.bin.b64"
+  },
+  {
+    "file": "bundle/am_01.bin",
+    "sha": "c7833295c5e00cd583212f94bd4895e763db9784",
+    "size": 5004,
+    "b64_len": 6672,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__am_01.bin.b64"
+  },
+  {
+    "file": "bundle/am_02.bin",
+    "sha": "6f8c2b17d549b37d8760a9bd66c9c1f1126a00f2",
+    "size": 5004,
+    "b64_len": 6672,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__am_02.bin.b64"
+  },
+  {
+    "file": "bundle/app_00.bin",
+    "sha": "48041760c823e440a5ba6acca5a83f77962c17f9",
+    "size": 7000,
+    "b64_len": 9336,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__app_00.bin.b64"
+  },
+  {
+    "file": "bundle/app_01.bin",
+    "sha": "b50c8c699e963fd278eb8529420229b07bef9644",
+    "size": 6820,
+    "b64_len": 9096,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__app_01.bin.b64"
+  },
+  {
+    "file": "bundle/bench_00.bin",
+    "sha": "81c39935a2d9f5421d39649bef3fd2833290571e",
+    "size": 7600,
+    "b64_len": 10136,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_00.bin.b64"
+  },
+  {
+    "file": "bundle/bench_01.bin",
+    "sha": "c81e3bdee930780dce4be84c6a7ffa7947f5493f",
+    "size": 7600,
+    "b64_len": 10136,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_01.bin.b64"
+  },
+  {
+    "file": "bundle/bench_02.bin",
+    "sha": "ee6bc900f81a23ab0f084a6c5af3a095141b1cef",
+    "size": 7600,
+    "b64_len": 10136,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_02.bin.b64"
+  },
+  {
+    "file": "bundle/bench_03.bin",
+    "sha": "2ecda92b05831abf988c221c56cb402925774029",
+    "size": 7600,
+    "b64_len": 10136,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_03.bin.b64"
+  },
+  {
+    "file": "bundle/bench_04.bin",
+    "sha": "578004a51639e609dfeaef4dee563d2f7b82c657",
+    "size": 7600,
+    "b64_len": 10136,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_04.bin.b64"
+  },
+  {
+    "file": "bundle/bench_05.bin",
+    "sha": "3099535a4372134f78f65ab959cd7f4b737b3cb4",
+    "size": 7600,
+    "b64_len": 10136,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_05.bin.b64"
+  },
+  {
+    "file": "bundle/bench_06.bin",
+    "sha": "39307e5c288f026d3ca552ea79d43d085f67c652",
+    "size": 7600,
+    "b64_len": 10136,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_06.bin.b64"
+  },
+  {
+    "file": "bundle/bench_07.bin",
+    "sha": "0a59297c7e69ebd5cf02fb859df50f5f0fdf90de",
+    "size": 7600,
+    "b64_len": 10136,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_07.bin.b64"
+  },
+  {
+    "file": "bundle/bench_08.bin",
+    "sha": "1e395caa4d3b61cda66f2fead41c4669d738bc3c",
+    "size": 7600,
+    "b64_len": 10136,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_08.bin.b64"
+  },
+  {
+    "file": "bundle/bench_09.bin",
+    "sha": "0ab9ff2cf09cc1e5b670f9388e7483262b5a3176",
+    "size": 7352,
+    "b64_len": 9804,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__bench_09.bin.b64"
+  },
+  {
+    "file": "bundle/fe_00.bin",
+    "sha": "4e2394f7d477ba66376f52e4900aa3488ce38cd6",
+    "size": 7000,
+    "b64_len": 9336,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__fe_00.bin.b64"
+  },
+  {
+    "file": "bundle/fe_01.bin",
+    "sha": "96f2b4f8a557307696ebc59692d12d9795d8068c",
+    "size": 6544,
+    "b64_len": 8728,
+    "b64_file": "scratch/vercel_stage2\\b64\\bundle__fe_01.bin.b64"
+  }
+]

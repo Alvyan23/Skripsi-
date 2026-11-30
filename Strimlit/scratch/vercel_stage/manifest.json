@@ -1,0 +1,107 @@
+[
+  {
+    "file": "Dockerfile.vercel",
+    "sha": "9fd6781134610776d768049e357e96ec42bd0950",
+    "size": 760,
+    "b64_len": 1016,
+    "b64_file": "scratch/vercel_stage\\b64\\Dockerfile.vercel.b64"
+  },
+  {
+    "file": "requirements.txt",
+    "sha": "45e18c661f1dc73e9036e377b4b1cb952b264c3c",
+    "size": 201,
+    "b64_len": 268,
+    "b64_file": "scratch/vercel_stage\\b64\\requirements.txt.b64"
+  },
+  {
+    "file": "unpack.py",
+    "sha": "67b50aac3c1949102fce4b79dd7866e94a39e879",
+    "size": 876,
+    "b64_len": 1168,
+    "b64_file": "scratch/vercel_stage\\b64\\unpack.py.b64"
+  },
+  {
+    "file": "bundle/am_00.bin",
+    "sha": "3759a1471729220f545ea3c36f30658935f93b9e",
+    "size": 10000,
+    "b64_len": 13336,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__am_00.bin.b64"
+  },
+  {
+    "file": "bundle/am_01.bin",
+    "sha": "efc05a5f3ba5e490982aba68feeea0e342998a7b",
+    "size": 10008,
+    "b64_len": 13344,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__am_01.bin.b64"
+  },
+  {
+    "file": "bundle/app.py.xz",
+    "sha": "714fc0160e2fb74178f62ce0ce0cb25b86f37ad7",
+    "size": 13820,
+    "b64_len": 18428,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__app.py.xz.b64"
+  },
+  {
+    "file": "bundle/bench_00.bin",
+    "sha": "6b5f5b0eb16f020378911678d4d46002e0623887",
+    "size": 12000,
+    "b64_len": 16000,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__bench_00.bin.b64"
+  },
+  {
+    "file": "bundle/bench_01.bin",
+    "sha": "829f9b8ae72d1b106871c2a17b2d3b2f9674dc86",
+    "size": 12000,
+    "b64_len": 16000,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__bench_01.bin.b64"
+  },
+  {
+    "file": "bundle/bench_02.bin",
+    "sha": "68acf4435f6b5d267a9e9e8fec3b0e3bb27b82a3",
+    "size": 12000,
+    "b64_len": 16000,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__bench_02.bin.b64"
+  },
+  {
+    "file": "bundle/bench_03.bin",
+    "sha": "12b70ef20f64990f1171cc1d286f29f581f5c492",
+    "size": 12000,
+    "b64_len": 16000,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__bench_03.bin.b64"
+  },
+  {
+    "file": "bundle/bench_04.bin",
+    "sha": "bfc2204416107c0eb68444ab6b394beed0f0168b",
+    "size": 12000,
+    "b64_len": 16000,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__bench_04.bin.b64"
+  },
+  {
+    "file": "bundle/bench_05.bin",
+    "sha": "2684aff0d85165d255761faedfa5270d4fb62d31",
+    "size": 12000,
+    "b64_len": 16000,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__bench_05.bin.b64"
+  },
+  {
+    "file": "bundle/bench_06.bin",
+    "sha": "99ed5ab46b2f4264faa4047c2294f946231a39ec",
+    "size": 12000,
+    "b64_len": 16000,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__bench_06.bin.b64"
+  },
+  {
+    "file": "bundle/bench_07.bin",
+    "sha": "b9206bcf3f0d136922f47051cf14d9f942336824",
+    "size": 10820,
+    "b64_len": 14428,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__bench_07.bin.b64"
+  },
+  {
+    "file": "bundle/fe.py.xz",
+    "sha": "493a41ccfb1572427f712bd8d65e56980a60cd14",
+    "size": 13544,
+    "b64_len": 18060,
+    "b64_file": "scratch/vercel_stage\\b64\\bundle__fe.py.xz.b64"
+  }
+]
