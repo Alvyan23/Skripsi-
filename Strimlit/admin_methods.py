@@ -215,7 +215,7 @@ def _base_layout(fig, h=380):
     if fig is None:
         return None
     fig.update_layout(
-        height=h, margin=dict(l=8, r=8, t=8, b=8), plot_bgcolor="#ffffff", paper_bgcolor="#ffffff",
+        height=h, margin=dict(l=8, r=8, t=8, b=40), plot_bgcolor="#ffffff", paper_bgcolor="#ffffff",
         font=dict(family="Plus Jakarta Sans, sans-serif", size=12, color="#334155"),
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
         hovermode="x unified",
@@ -224,6 +224,8 @@ def _base_layout(fig, h=380):
     )
     if not (fig.layout.yaxis.title and fig.layout.yaxis.title.text):
         fig.update_layout(yaxis_title="Jumlah Pengunjung")
+    if not (fig.layout.xaxis.title and fig.layout.xaxis.title.text):
+        fig.update_layout(xaxis_title="Periode")
     return fig
 
 
@@ -540,8 +542,9 @@ def _stack_fig(dates, items, h_per=150):
             x=dates, y=y, mode="lines", showlegend=False,
             line=dict(color=_PAL[i % len(_PAL)], width=1.6),
             hovertemplate=f"{t}: %{{y:,.2f}}<extra></extra>"), row=i + 1, col=1)
+    fig.update_xaxes(title_text="Periode", row=n, col=1)
     fig.update_layout(height=max(h_per * n, 320), plot_bgcolor="#ffffff", paper_bgcolor="#ffffff",
-                      margin=dict(l=10, r=10, t=30, b=10),
+                      margin=dict(l=10, r=10, t=30, b=40),
                       font=dict(family="Plus Jakarta Sans, sans-serif", size=11, color="#334155"))
     return fig
 
@@ -615,8 +618,10 @@ def fig_norm_pra(dates, y_raw, y_norm, nama):
                              hovertemplate="Normalisasi: %{y:.4f}<extra></extra>"), row=1, col=2)
     fig.update_yaxes(title_text="Nilai Asli", row=1, col=1)
     fig.update_yaxes(title_text="Value (0–1)", range=[-0.05, 1.05], row=1, col=2)
+    fig.update_xaxes(title_text="Periode", row=1, col=1)
+    fig.update_xaxes(title_text="Periode", row=1, col=2)
     fig.update_layout(height=380, plot_bgcolor="#ffffff", paper_bgcolor="#ffffff",
-                      margin=dict(l=10, r=10, t=40, b=10), showlegend=False,
+                      margin=dict(l=10, r=10, t=40, b=40), showlegend=False,
                       font=dict(family="Plus Jakarta Sans, sans-serif", size=11, color="#334155"))
     return fig
 
@@ -1592,7 +1597,7 @@ def fig_interpolasi(h):
             marker=dict(size=8, color="#ef4444", symbol="diamond"),
             hovertemplate="Imputasi Gap: %{y:,.0f}<extra></extra>"
         ))
-    fig.update_layout(yaxis_title="Jumlah Pengunjung", xaxis_title="Tahun & Bulan")
+    fig.update_layout(yaxis_title="Jumlah Pengunjung", xaxis_title="Periode")
     return _base_layout(fig, h=400)
 
 
@@ -1615,9 +1620,10 @@ def fig_iceemdan(h):
             line=dict(color=colors[idx % len(colors)], width=1.8), showlegend=False,
             hovertemplate=f"{k}: %{{y:,.2f}}<extra></extra>"
         ), row=idx + 1, col=1)
+    fig.update_xaxes(title_text="Periode", row=n_ice, col=1)
     fig.update_layout(
         height=max(140 * n_ice, 520), plot_bgcolor="#ffffff", paper_bgcolor="#ffffff",
-        margin=dict(l=10, r=10, t=30, b=10),
+        margin=dict(l=10, r=10, t=30, b=40),
         font=dict(family="Plus Jakarta Sans, sans-serif", size=11, color="#334155"))
     return fig
 
@@ -1635,7 +1641,7 @@ def fig_vmd(h, max_modes=12):
             x=tgl, y=m_vals, mode="lines", name=m_name, line=dict(width=1.5),
             hovertemplate=f"{m_name}: %{{y:,.2f}}<extra></extra>"
         ))
-    fig.update_layout(yaxis_title="Nilai Amplitudo Sub-Mode", xaxis_title="Periode Waktu")
+    fig.update_layout(yaxis_title="Nilai Amplitudo Sub-Mode", xaxis_title="Periode")
     return _base_layout(fig, h=420)
 
 
@@ -1667,9 +1673,11 @@ def fig_normalisasi(h, comp_name=None):
         hovertemplate="Normalisasi: %{y:.4f}<extra></extra>"), row=1, col=2)
     fig.update_yaxes(title_text="Nilai Asli", row=1, col=1)
     fig.update_yaxes(title_text="Value (0–1)", range=[-0.05, 1.05], row=1, col=2)
+    fig.update_xaxes(title_text="Periode", row=1, col=1)
+    fig.update_xaxes(title_text="Periode", row=1, col=2)
     fig.update_layout(
         height=380, plot_bgcolor="#ffffff", paper_bgcolor="#ffffff",
-        margin=dict(l=10, r=10, t=35, b=10),
+        margin=dict(l=10, r=10, t=35, b=40),
         font=dict(family="Plus Jakarta Sans, sans-serif", size=11, color="#334155"))
     return fig
 
@@ -1709,10 +1717,11 @@ def fig_denormalisasi(h, comp_name=None):
     fig.update_yaxes(title_text="Nilai", tickformat=",.0f", row=2, col=1)
     fig.update_layout(
         height=680, plot_bgcolor="#ffffff", paper_bgcolor="#ffffff",
-        margin=dict(l=10, r=10, t=55, b=10), hovermode="x unified",
+        margin=dict(l=10, r=10, t=55, b=40), hovermode="x unified",
         font=dict(family="Plus Jakarta Sans, sans-serif", size=11, color="#334155"),
         legend=dict(orientation="h", yanchor="bottom", y=1.03, xanchor="left", x=0))
     fig.update_xaxes(tickformat="%b %Y", dtick="M2")
+    fig.update_xaxes(title_text="Periode", row=2, col=1)
     return fig
 
 
