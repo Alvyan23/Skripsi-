@@ -820,12 +820,12 @@ def _metric_card(cls, label, nilai, sub):
 
 def _layout(fig, h=380):
     fig.update_layout(
-        height=h, margin=dict(l=8, r=8, t=8, b=40), plot_bgcolor="#ffffff", paper_bgcolor="#ffffff",
+        height=h, margin=dict(l=8, r=8, t=8, b=45), plot_bgcolor="#ffffff", paper_bgcolor="#ffffff",
         font=dict(family="Plus Jakarta Sans, sans-serif", size=12, color="#334155"),
         legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
         hovermode="x unified",
-        xaxis=dict(title="Periode", showgrid=False, tickformat="%Y", dtick="M12", linecolor="#cbd5e1"),
-        yaxis=dict(title="Jumlah Pengunjung", gridcolor="#e2e8f0", tickformat=",.0f", zeroline=False),
+        xaxis=dict(title="Periode", automargin=True, showgrid=False, tickformat="%Y", dtick="M12", linecolor="#cbd5e1"),
+        yaxis=dict(title="Jumlah Pengunjung", automargin=True, gridcolor="#e2e8f0", tickformat=",.0f", zeroline=False),
     )
     return fig
 
@@ -987,7 +987,14 @@ def user_page():
 # ============================================================
 # HALAMAN: ADMIN (Dashboard sama seperti User + pilihan metode)
 # ============================================================
+import importlib
 import admin_methods as am
+_am_file = getattr(am, "__file__", None)
+if _am_file and os.path.exists(_am_file):
+    _am_mtime = os.path.getmtime(_am_file)
+    if getattr(am, "_LOADED_MTIME", None) != _am_mtime:
+        am = importlib.reload(am)
+        am._LOADED_MTIME = _am_mtime
 
 def admin_page():
     if st.session_state.role != "Admin":
